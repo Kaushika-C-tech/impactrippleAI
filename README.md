@@ -10,4 +10,4 @@ An interactive web connecting  user needs and survey insights to the **17 UN Sus
 - **Survey-Backed Insights:** Built from real respondent data highlighting key daily pain points and willingness to adopt impact-driven solutions.
 
 ## 🔗 Live Demo
-Visit the live site: https://sites.google.com/d/1BrFeXAIi6rTeEfKIWUt-geakYNmbfgAb/p/1InY18zMaS-3Liot5aGQoPXLnfwfvZMOj/edit
+Visit the live site: https://sites.google.com/view/kaushikac-ai-sustainable-in/full-page-embed
